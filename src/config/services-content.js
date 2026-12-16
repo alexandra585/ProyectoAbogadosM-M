@@ -5,7 +5,7 @@ export const SERVICE_CONTENT = {
     seoTitle: 'Abogado Penalista en Lima Norte y Cercado – Atención 24/7',
     description: 'Abogados penalistas en Lima: defensa en detenciones, flagrancia, prisión preventiva y juicio oral. Atención 24 horas en comisarías y fiscalías. Llame al 912 417 650.',
     intro: [
-      'Una detención o una citación fiscal exige actuar en las primeras horas. En M&M Abogados brindamos defensa penal técnica desde la sede policial y fiscal hasta el juicio oral, con atención 24 horas para casos de flagrancia en Lima Norte, Cercado de Lima y Callao.',
+      'Una detención o una citación fiscal exige actuar en las primeras horas. En Abogados & Asociados Magallanes brindamos defensa penal técnica desde la sede policial y fiscal hasta el juicio oral, con atención 24 horas para casos de flagrancia en Lima Norte, Cercado de Lima y Callao.',
       'Asumimos la defensa de imputados y también la representación de agraviados que buscan que su denuncia avance. Trabajamos cada caso con una teoría del caso clara, revisión de la carpeta fiscal y presencia en todas las audiencias.',
     ],
     faqs: [

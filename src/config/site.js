@@ -1,14 +1,14 @@
 import { Scale, Users, Gavel, Shield, Baby, Briefcase, Building2, Home, BrainCircuit } from 'lucide-react'
 
 export const SITE = {
-  name: 'M&M Abogados', legalName: 'Estudio Jurídico Magallanes - Montero (M&M)', tagline: 'Compromiso y excelencia en cada caso',
+  name: 'Abogados & Asociados Magallanes', legalName: 'Abogados & Asociados Magallanes-Montero SAC', tagline: 'Compromiso y excelencia en cada caso',
   phone: '912 417 650', phoneRaw: '51912417650', email: 'abogadoasociadomym@gmail.com',
   whatsapp: 'https://wa.me/51912417650?text=Hola%2C%20necesito%20una%20consulta%20legal%20urgente',
   // Formulario: crear una clave gratis en https://web3forms.com con el correo del estudio y ponerla en Vercel
   // como variable de entorno PUBLIC_WEB3FORMS_KEY. Sin clave, el formulario envía la consulta por WhatsApp.
   offices: [
     { id: 'independencia', tag: 'Sede corporativa', name: 'Sede Principal – Lima Norte (Independencia)', address: 'Av. Carlos Izaguirre N°154 – 3er Piso, Of. 301, Independencia, Lima', ref: 'Frente a la Municipalidad de Independencia', hours: 'Lunes a Viernes: 8:30 am – 7:00 pm | Sábados previa cita', map: 'https://maps.google.com/?q=Av.+Carlos+Izaguirre+154+Independencia+Lima' },
-    { id: 'centro', tag: 'Litigios & Penal', name: 'Sede Centro – Tribunales y Fiscalías', address: 'Cercado de Lima (atención especializada en litigios y casos penales)', ref: 'Contigua al Palacio de Justicia, Ministerio Público y DIRINCRI', hours: 'Cobertura 24 horas para flagrancias e investigaciones urgentes', map: 'https://maps.google.com/?q=Palacio+de+Justicia+Lima' },
+    { id: 'cercado', tag: 'Litigios & Penal', name: 'Sede Centro – Tribunales y Fiscalías', address: 'Av. Paraguay 400, Cercado de Lima', ref: 'Contigua al Palacio de Justicia, Ministerio Público y DIRINCRI', hours: 'Cobertura 24 horas para flagrancias e investigaciones urgentes', map: 'https://maps.google.com/?q=Av.+Paraguay+400+Cercado+de+Lima' },
   ],
 }
 export const NAV = [

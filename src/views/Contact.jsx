@@ -20,7 +20,7 @@ export default function Contact({ form }) {
       </div></Reveal>
 
       <div className="space-y-6">
-        {SITE.offices.map((o, i) => (<Reveal key={o.id} delay={i * 0.1}><article className="card-lift rounded-lg border-t-4 border-gold bg-white p-6 shadow-sm">
+        {SITE.offices.map((o, i) => (<Reveal key={o.id} delay={i * 0.1}><article id={o.id} className="card-lift scroll-mt-20 rounded-lg border-t-4 border-gold bg-white p-6 shadow-sm">
           <p className="text-[10px] font-semibold uppercase tracking-widest text-gold-dark">{o.tag}</p><h3 className="text-lg font-semibold">{o.name}</h3>
           <ul className="mt-3 space-y-2 text-sm text-slate-600"><li className="flex gap-2"><MapPin size={16} className="mt-0.5 shrink-0 text-gold" />{o.address}</li>
             <li className="flex gap-2 text-xs text-slate-500"><Navigation size={14} className="shrink-0" />{o.ref}</li><li className="flex gap-2 text-xs text-slate-500"><Clock size={14} className="shrink-0" />{o.hours}</li></ul>

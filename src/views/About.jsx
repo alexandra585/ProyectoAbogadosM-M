@@ -131,7 +131,7 @@ export default function About() {
             <div className="mt-12 rounded-lg bg-navy p-10 text-center">
               <Quote className="mx-auto mb-4 text-gold" />
               <blockquote className="mx-auto max-w-3xl font-serif text-2xl italic leading-snug text-white md:text-3xl">“La abogacía no es un simple oficio de formas, sino un sacerdocio cívico donde la libertad y la justicia solo se conquistan con preparación técnica implacable y honor intachable.”</blockquote>
-              <p className="mt-6 font-semibold text-gold">Estudio Jurídico Magallanes – Montero (M&M)</p>
+              <p className="mt-6 font-semibold text-gold">Abogados & Asociados Magallanes</p>
               <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
                 <Link to="/contacto" className="btn-gold">Agendar audiencia privada</Link>
                 <Link to="/contacto" className="btn-ghost">Enviar consulta escrita</Link>

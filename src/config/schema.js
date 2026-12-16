@@ -7,8 +7,8 @@ export function localBusinessSchema(baseUrl) {
     '@context': 'https://schema.org',
     '@type': 'LegalService',
     '@id': `${baseUrl}/#estudio`,
-    name: SITE.legalName,
-    alternateName: SITE.name,
+    name: SITE.name,
+    legalName: SITE.legalName,
     url: baseUrl,
     logo: `${baseUrl}/logo.png`,
     image: `${baseUrl}/og-image.jpg`,
@@ -31,6 +31,12 @@ export function localBusinessSchema(baseUrl) {
     knowsAbout: SERVICES.map(s => s.title),
     // Cuando existan, agregar aquí las URLs de Facebook, Instagram, TikTok y la ficha de Google Maps:
     sameAs: [],
+    department: [{
+      '@type': 'LegalService',
+      name: `${SITE.name} – Sede Cercado de Lima`,
+      telephone: `+${SITE.phoneRaw}`,
+      address: { '@type': 'PostalAddress', streetAddress: 'Av. Paraguay 400', addressLocality: 'Cercado de Lima', addressRegion: 'Lima', addressCountry: 'PE' },
+    }],
   }
 }
 

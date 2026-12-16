@@ -24,7 +24,7 @@ export default function ContactForm() {
     try {
       const r = await fetch('https://api.web3forms.com/submit', {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ access_key: KEY, subject: `Nueva consulta web: ${f.type}`, from_name: 'Web M&M Abogados', name: f.name, phone: f.phone, materia: f.type, message: f.msg }),
+        body: JSON.stringify({ access_key: KEY, subject: `Nueva consulta web: ${f.type}`, from_name: 'Web Abogados & Asociados Magallanes', name: f.name, phone: f.phone, materia: f.type, message: f.msg }),
       })
       const j = await r.json()
       setStatus(j.success ? 'sent' : 'error')
@@ -40,7 +40,7 @@ export default function ContactForm() {
     <label className={L} htmlFor="c">Tipo de caso / materia jurídica *</label>
     <select id="c" required className="input" value={f.type} onChange={set('type')}><option value="">Seleccione la especialidad correspondiente</option>{CASE_TYPES.map(c => <option key={c}>{c}</option>)}</select>
     <label className={L} htmlFor="m">Descripción breve de su situación *</label><textarea id="m" required rows={4} className="input resize-none" placeholder="Detalle las fechas clave, citaciones, juzgado o estado actual del procedimiento…" value={f.msg} onChange={set('msg')} />
-    <label className="mt-4 flex gap-2 text-xs text-slate-500"><input type="checkbox" required checked={f.ok} onChange={set('ok')} className="mt-0.5 accent-[#D4AF37]" /><span>Autorizo el tratamiento de mis datos para atender mi consulta, según la <a href="/privacidad" className="underline">Política de privacidad</a>.</span></label>
+    <label className="mt-4 flex gap-2 text-xs text-slate-500"><input type="checkbox" required checked={f.ok} onChange={set('ok')} className="mt-0.5 accent-[#C9A54C]" /><span>Autorizo el tratamiento de mis datos para atender mi consulta, según la <a href="/privacidad" className="underline">Política de privacidad</a>.</span></label>
     {status === 'error' && <p className="mt-4 flex gap-2 rounded bg-red-50 p-3 text-sm text-red-700"><AlertTriangle size={16} className="mt-0.5 shrink-0" />No se pudo enviar. Escríbanos por WhatsApp al {SITE.phone}.</p>}
     <button disabled={status === 'sending'} className="btn-gold mt-5 w-full disabled:opacity-60">{status === 'sending' ? 'Enviando…' : <>Solicitar evaluación de caso <ArrowRight size={16} /></>}</button>
   </form>)

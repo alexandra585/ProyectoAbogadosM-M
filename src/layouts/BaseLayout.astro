@@ -7,9 +7,10 @@ import { SITE } from '../config/site.js'
 import { localBusinessSchema } from '../config/schema.js'
 
 const { title, description, image = '/og-image.jpg', type = 'website', schema = [], noindex = false } = Astro.props
-const fullTitle = title.includes('M&M') ? title : `${title} | M&M Abogados`
+const fullTitle = title.includes('Magallanes') ? title : `${title} | ${SITE.name}`
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site).href
 const ogImage = new URL(image, Astro.site).href
+const gscToken = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION
 const schemas = [localBusinessSchema(Astro.site.href.replace(/\/$/, '')), ...schema]
 ---
 <!doctype html>
@@ -21,9 +22,10 @@ const schemas = [localBusinessSchema(Astro.site.href.replace(/\/$/, '')), ...sch
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
+    {gscToken && <meta name="google-site-verification" content={gscToken} />}
     <link rel="icon" href="/logo-192.png" />
     <link rel="apple-touch-icon" href="/logo-192.png" />
-    <meta name="theme-color" content="#0D1B2A" />
+    <meta name="theme-color" content="#0B1F3A" />
 
     <meta property="og:type" content={type} />
     <meta property="og:locale" content="es_PE" />

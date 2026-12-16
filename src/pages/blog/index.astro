@@ -7,11 +7,11 @@ const posts = (await getCollection('blog', p => !p.data.draft))
   .sort((a, b) => b.data.date - a.data.date)
   .map(p => ({ slug: p.id, title: p.data.title, description: p.data.description, category: p.data.category, date: p.data.date.toISOString(), cover: p.data.cover }))
 ---
-<BaseLayout title="Blog Legal – Guías de Derecho Penal, Familia e Inmobiliario en Perú" description="Guías claras sobre sus derechos: detenciones, pensión de alimentos, compraventa de inmuebles y más. Escritas por el equipo de M&M Abogados en Lima.">
+<BaseLayout title="Blog Legal – Guías de Derecho Penal, Familia e Inmobiliario en Perú" description="Guías claras sobre sus derechos: detenciones, pensión de alimentos, compraventa de inmuebles y más. Escritas por el equipo de Abogados & Asociados Magallanes en Lima.">
   <section class="bg-navy py-16 text-white"><div class="mx-auto max-w-6xl px-4">
     <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Boletín jurídico</p>
     <h1 class="mt-3 text-4xl font-semibold !text-white md:text-5xl">Actualidad Legal <em class="text-gold">& Asesoría</em></h1>
-    <p class="mt-4 max-w-2xl text-slate-300">Información clave para proteger sus derechos y su patrimonio, explicada por el equipo de M&M Abogados.</p>
+    <p class="mt-4 max-w-2xl text-slate-300">Información clave para proteger sus derechos y su patrimonio, explicada por el equipo de Abogados & Asociados Magallanes.</p>
   </div></section>
   <section class="bg-gray-50 py-12">
     <BlogList client:visible posts={posts} />

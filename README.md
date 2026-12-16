@@ -1,4 +1,4 @@
-# M&M Abogados – Web corporativa
+# Abogados & Asociados Magallanes – Web corporativa
 
 Astro 7 + React 19 (solo para partes interactivas) + Tailwind 3. Cada página se genera como HTML estático, así Google lee todo el contenido.
 
@@ -19,3 +19,13 @@ Crear una clave gratis en https://web3forms.com con el correo del estudio y agre
 
 ## Despliegue en Vercel
 Vercel detecta Astro automáticamente. Usar Node 22 o superior (Settings → Build and Deployment → Node.js Version).
+
+## Google Search Console
+En Search Console elegir "Prefijo de la URL", método "Etiqueta HTML", copiar solo el código del atributo `content`
+y guardarlo en Vercel como `PUBLIC_GOOGLE_SITE_VERIFICATION`. Volver a desplegar y pulsar "Verificar".
+Luego enviar el sitemap: `sitemap-index.xml`.
+
+## Google Business Profile
+En el campo "Sitio web" de cada ficha usar el enlace de su sede:
+- Independencia: `/contacto#independencia`
+- Cercado de Lima: `/contacto#cercado`

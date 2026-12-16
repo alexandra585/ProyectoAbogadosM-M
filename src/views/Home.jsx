@@ -23,8 +23,8 @@ export default function Home() {
         </Reveal>
         <Reveal delay={0.2} className="lg:col-span-2">
           <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center shadow-2xl">
-            <img src="/logo-192.png" alt="Sello M&M" className="mx-auto h-32 w-32 rounded-lg object-cover" />
-            <h2 className="mt-5 text-2xl !text-gold">Magallanes – Montero</h2>
+            <img src="/logo-192.png" alt="Logo Abogados & Asociados Magallanes" className="mx-auto h-32 w-32 rounded-lg object-cover" />
+            <h2 className="mt-5 text-2xl !text-gold">Magallanes</h2>
             <p className="text-xs uppercase tracking-[0.3em] text-slate-300">Abogados & Asociados</p>
             <ul className="mt-6 space-y-2 rounded bg-white/5 p-4 text-left text-sm">
               <li className="flex gap-2"><BadgeCheck size={16} className="text-gold" />Colegiatura Oficial Vigente · CAL</li>
@@ -52,7 +52,7 @@ export default function Home() {
       <div className="grid gap-6 md:grid-cols-3">
         <Reveal><div className="card-lift h-full rounded-lg bg-white p-8 shadow-sm">
           <h3 className="text-xl font-semibold">Nosotros: Tradición y Vanguardia Jurídica</h3>
-          <p className="mt-4 text-sm leading-relaxed text-slate-500">M&M Abogados combina la solemnidad del litigio tradicional con la agilidad metodológica contemporánea, con especialistas colegiados en continua formación.</p>
+          <p className="mt-4 text-sm leading-relaxed text-slate-500">Abogados & Asociados Magallanes combina la solemnidad del litigio tradicional con la agilidad metodológica contemporánea, con especialistas colegiados en continua formación.</p>
           <Link to="/nosotros" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-gold-dark">Conocer al equipo <ArrowRight size={14} /></Link></div></Reveal>
         <Reveal delay={0.1}><div className="card-lift h-full rounded-lg bg-navy p-8 text-white shadow-sm">
           <h3 className="text-xl font-semibold !text-white">Patrocinio en Litigios Complejos</h3>

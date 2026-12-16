@@ -4,9 +4,9 @@ import { NAV } from '../config/site'
 
 export function Logo() {
   return (<a href="/" className="flex items-center gap-3">
-    <img src="/logo-192.png" alt="Logo M&M Abogados" width="40" height="40" className="h-10 w-10 rounded object-cover" />
-    <span className="leading-tight"><span className="block font-serif text-xl font-bold text-gold">M&M Abogados</span>
-      <span className="block text-[10px] font-semibold uppercase tracking-[0.25em] text-slate-300">Magallanes – Montero</span></span>
+    <img src="/logo-192.png" alt="Logo Abogados & Asociados Magallanes" width="40" height="40" className="h-10 w-10 rounded object-cover" />
+    <span className="leading-tight"><span className="block text-[10px] font-semibold uppercase tracking-[0.25em] text-slate-300">Abogados &amp; Asociados</span>
+      <span className="block font-serif text-xl font-bold text-gold">Magallanes</span></span>
   </a>)
 }
 
