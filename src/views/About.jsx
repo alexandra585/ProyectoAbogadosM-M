@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom'
+import Link from '../components/Link'
 import { ArrowRight, Target, Eye, Quote } from 'lucide-react'
-import SEO from '../components/SEO'
 import Reveal from '../components/Reveal'
 import SectionTitle from '../components/SectionTitle'
 import { STATS, TEAM, VALUES } from '../config/site'
@@ -19,7 +18,6 @@ export default function About() {
   
   return (
     <>
-      <SEO title="Nosotros – Nuestro Equipo Legal" description="Conoce al equipo de abogados de Magallanes - Montero: más de 18 años de experiencia en litigios penales, familia y derecho corporativo en Lima." />
       
       <section className="bg-white py-20 text-center">
         <div className="mx-auto max-w-3xl px-4">
