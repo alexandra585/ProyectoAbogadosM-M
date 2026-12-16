@@ -13,6 +13,7 @@ export function localBusinessSchema(baseUrl) {
     logo: `${baseUrl}/logo.png`,
     image: `${baseUrl}/og-image.jpg`,
     telephone: `+${SITE.phoneRaw}`,
+    contactPoint: [SITE.phoneRaw, SITE.phone2Raw].map(t => ({ '@type': 'ContactPoint', telephone: `+${t}`, contactType: 'customer service', availableLanguage: 'Spanish', hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], opens: '00:00', closes: '23:59' } })),
     email: SITE.email,
     priceRange: '$$',
     address: {
@@ -35,7 +36,7 @@ export function localBusinessSchema(baseUrl) {
       '@type': 'LegalService',
       name: `${SITE.name} – Sede Cercado de Lima`,
       telephone: `+${SITE.phoneRaw}`,
-      address: { '@type': 'PostalAddress', streetAddress: 'Av. Paraguay 400', addressLocality: 'Cercado de Lima', addressRegion: 'Lima', addressCountry: 'PE' },
+      address: { '@type': 'PostalAddress', streetAddress: 'Jr. Paraguay 400, Of. 206', addressLocality: 'Cercado de Lima', addressRegion: 'Lima', addressCountry: 'PE' },
     }],
   }
 }

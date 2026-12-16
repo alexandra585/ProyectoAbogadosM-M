@@ -14,7 +14,7 @@ export default function Footer() {
       <div><h3 className="mb-4 border-b border-white/10 pb-2 font-serif text-lg !text-white">Contacto Directo</h3>
         <ul className="space-y-3 text-sm">
           <li className="flex gap-2 break-all"><Mail size={16} className="mt-0.5 shrink-0 text-gold" />{SITE.email}</li>
-          <li className="flex gap-2"><Phone size={16} className="text-gold" />{SITE.phone}</li>
+          <li className="flex gap-2"><Phone size={16} className="text-gold" />{SITE.phone} · {SITE.phone2}</li>
           <li className="flex gap-2"><MapPin size={16} className="shrink-0 text-gold" />{SITE.offices[0].address}</li></ul></div>
     </div>
     <div className="border-t border-white/10 py-5 text-center text-xs text-slate-500">© {new Date().getFullYear()} {SITE.legalName}. Todos los derechos reservados.</div>
