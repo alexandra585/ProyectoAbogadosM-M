@@ -1,5 +1,5 @@
-import { motion } from 'framer-motion'
+// Animación de aparición sin JavaScript pesado: el contenido SIEMPRE está en el HTML
+// (Google lo lee), y un script pequeño en el layout añade la clase "is-visible" al hacer scroll.
 export default function Reveal({ children, delay = 0, className = '' }) {
-  return (<motion.div className={className} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, margin: '-60px' }} transition={{ duration: 0.6, delay, ease: 'easeOut' }}>{children}</motion.div>)
+  return <div className={`reveal ${className}`} style={delay ? { transitionDelay: `${delay}s` } : undefined}>{children}</div>
 }

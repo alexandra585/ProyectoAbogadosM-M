@@ -1,13 +1,11 @@
-import { Link } from 'react-router-dom'
+import Link from '../components/Link'
 import { ArrowRight, CheckCircle2, Phone, MessageSquare } from 'lucide-react'
-import SEO from '../components/SEO'
 import Reveal from '../components/Reveal'
 import SectionTitle from '../components/SectionTitle'
 import { SERVICES, STEPS, SITE } from '../config/site'
 
 export default function Services() {
   return (<>
-    <SEO title="Especialidades Legales" description="Derecho Penal, Familia, Civil, Laboral, Corporativo e Inmobiliario. Defensa estratégica y atención 24/7 en Lima." />
     <section className="bg-navy py-20 text-white"><div className="mx-auto max-w-6xl px-4">
       <Reveal><p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Excelencia jurisdiccional y litigio</p>
         <h1 className="mt-4 max-w-3xl text-4xl font-semibold !text-white md:text-5xl">Nuestras Áreas de <em className="text-gold">Práctica Legal</em></h1>
@@ -19,9 +17,9 @@ export default function Services() {
         {SERVICES.map((s, i) => (<Reveal key={s.title} delay={(i % 3) * 0.1}><article className="card-lift flex h-full flex-col rounded-lg bg-white p-6 shadow-sm">
           <div className="flex items-center justify-between"><span className="flex h-11 w-11 items-center justify-center rounded bg-gold/15 text-gold-dark"><s.icon size={22} /></span>
             <span className={`rounded-full px-2 py-1 text-[10px] font-semibold uppercase ${i === 0 ? 'bg-red-100 text-red-700' : 'bg-gray-100 text-slate-500'}`}>{s.badge}</span></div>
-          <h2 className="mt-4 text-xl font-semibold">{s.title}</h2><p className="mt-2 text-sm text-slate-500">{s.text}</p>
+          <h2 className="mt-4 text-xl font-semibold"><a href={`/especialidades/${s.slug}`} className="hover:text-gold-dark">{s.title}</a></h2><p className="mt-2 text-sm text-slate-500">{s.text}</p>
           <ul className="mb-6 mt-4 flex-1 space-y-2 text-xs text-slate-600">{s.items.map(it => <li key={it} className="flex gap-2"><CheckCircle2 size={14} className="mt-0.5 shrink-0 text-gold-dark" />{it}</li>)}</ul>
-          <Link to="/contacto" className="flex items-center justify-between rounded bg-navy px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-white hover:bg-navy-700">Consultar caso {s.title.replace('Derecho de ', '').replace('Derecho ', '').toLowerCase()} <ArrowRight size={14} /></Link>
+          <Link to={`/especialidades/${s.slug}`} className="flex items-center justify-between rounded bg-navy px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-white hover:bg-navy-700">Ver {s.title.toLowerCase()} <ArrowRight size={14} /></Link>
         </article></Reveal>))}
       </div></div></section>
 

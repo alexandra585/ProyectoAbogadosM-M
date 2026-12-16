@@ -1,13 +1,11 @@
-import { Link } from 'react-router-dom'
+import Link from '../components/Link'
 import { ArrowRight, MessageSquare, Phone, Star, BadgeCheck, Scale, ShieldCheck } from 'lucide-react'
-import SEO from '../components/SEO'
 import Reveal from '../components/Reveal'
 import SectionTitle from '../components/SectionTitle'
 import { PILLARS, SERVICES, TESTIMONIALS, SITE } from '../config/site'
 
 export default function Home() {
   return (<>
-    <SEO title="Defensa Legal Sólida y Comprometida en Lima" description="Estudio jurídico especialista en Derecho Penal y de Familia. Atención de emergencias 24/7 en Lima, Perú." />
     <section className="bg-navy text-white">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 lg:grid-cols-5">
         <Reveal className="lg:col-span-3">
@@ -25,8 +23,8 @@ export default function Home() {
         </Reveal>
         <Reveal delay={0.2} className="lg:col-span-2">
           <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center shadow-2xl">
-            <img src="/logo.png" alt="Sello M&M" className="mx-auto h-32 w-32 rounded-lg object-cover" />
-            <h2 className="mt-5 text-2xl !text-gold">Magallanes – Montero</h2>
+            <img src="/logo-192.png" alt="Logo Abogados & Asociados Magallanes" className="mx-auto h-32 w-32 rounded-lg object-cover" />
+            <h2 className="mt-5 text-2xl !text-gold">Magallanes</h2>
             <p className="text-xs uppercase tracking-[0.3em] text-slate-300">Abogados & Asociados</p>
             <ul className="mt-6 space-y-2 rounded bg-white/5 p-4 text-left text-sm">
               <li className="flex gap-2"><BadgeCheck size={16} className="text-gold" />Colegiatura Oficial Vigente · CAL</li>
@@ -54,11 +52,11 @@ export default function Home() {
       <div className="grid gap-6 md:grid-cols-3">
         <Reveal><div className="card-lift h-full rounded-lg bg-white p-8 shadow-sm">
           <h3 className="text-xl font-semibold">Nosotros: Tradición y Vanguardia Jurídica</h3>
-          <p className="mt-4 text-sm leading-relaxed text-slate-500">M&M Abogados combina la solemnidad del litigio tradicional con la agilidad metodológica contemporánea, con especialistas colegiados en continua formación.</p>
+          <p className="mt-4 text-sm leading-relaxed text-slate-500">Abogados & Asociados Magallanes combina la solemnidad del litigio tradicional con la agilidad metodológica contemporánea, con especialistas colegiados en continua formación.</p>
           <Link to="/nosotros" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-gold-dark">Conocer al equipo <ArrowRight size={14} /></Link></div></Reveal>
         <Reveal delay={0.1}><div className="card-lift h-full rounded-lg bg-navy p-8 text-white shadow-sm">
           <h3 className="text-xl font-semibold !text-white">Patrocinio en Litigios Complejos</h3>
-          <div className="mt-4 space-y-3">{SERVICES.slice(0, 3).map(s => (<div key={s.title} className="rounded bg-white/5 p-3"><p className="font-serif text-gold">{s.title}</p><p className="text-xs text-slate-300">{s.text}</p></div>))}</div>
+          <div className="mt-4 space-y-3">{SERVICES.slice(0, 3).map(s => (<a key={s.title} href={`/especialidades/${s.slug}`} className="block rounded bg-white/5 p-3 transition hover:bg-white/10"><p className="font-serif text-gold">{s.title}</p><p className="text-xs text-slate-300">{s.text}</p></a>))}</div>
           <Link to="/especialidades" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold">Ver todas las especialidades <ArrowRight size={14} /></Link></div></Reveal>
         <Reveal delay={0.2}><div className="card-lift h-full rounded-lg bg-white p-8 shadow-sm">
           <h3 className="text-xl font-semibold">Atención Inmediata · Mesa de Partes</h3>
