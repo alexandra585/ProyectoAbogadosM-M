@@ -28,8 +28,9 @@ export default function Contact({ form }) {
           <a href={o.map} target="_blank" rel="noreferrer" className="mt-3 flex items-center justify-center gap-2 rounded bg-gray-100 py-3 text-sm font-semibold text-navy transition hover:bg-gray-200">Ver en Google Maps <ExternalLink size={14} /></a>
         </article></Reveal>))}
         <div className="grid gap-4 sm:grid-cols-2">
-          <a href={`tel:+${SITE.phoneRaw}`} className="card-lift rounded-lg bg-white p-4 shadow-sm"><Phone size={18} className="text-gold-dark" /><p className="mt-2 text-[10px] uppercase tracking-wider text-slate-400">Celular / urgencias</p><b className="text-lg text-navy">{SITE.phone}</b></a>
-          <a href={`mailto:${SITE.email}`} className="card-lift rounded-lg bg-white p-4 shadow-sm"><Mail size={18} className="text-gold-dark" /><p className="mt-2 text-[10px] uppercase tracking-wider text-slate-400">Correo institucional</p><b className="block truncate text-sm text-navy">{SITE.email}</b></a></div>
+          <a href={`tel:+${SITE.phoneRaw}`} className="card-lift rounded-lg bg-white p-4 shadow-sm"><Phone size={18} className="text-gold-dark" /><p className="mt-2 text-[10px] uppercase tracking-wider text-slate-400">WhatsApp 24 h / urgencias</p><b className="block text-lg text-navy">{SITE.phone}</b></a>
+          <a href={`https://wa.me/${SITE.phone2Raw}`} target="_blank" rel="noreferrer" className="card-lift rounded-lg bg-white p-4 shadow-sm"><Phone size={18} className="text-gold-dark" /><p className="mt-2 text-[10px] uppercase tracking-wider text-slate-400">WhatsApp 24 h</p><b className="block text-lg text-navy">{SITE.phone2}</b></a>
+          <a href={`mailto:${SITE.email}`} className="card-lift sm:col-span-2 rounded-lg bg-white p-4 shadow-sm"><Mail size={18} className="text-gold-dark" /><p className="mt-2 text-[10px] uppercase tracking-wider text-slate-400">Correo institucional</p><b className="block truncate text-sm text-navy">{SITE.email}</b></a></div>
       </div></div></section>
   </>)
 }
